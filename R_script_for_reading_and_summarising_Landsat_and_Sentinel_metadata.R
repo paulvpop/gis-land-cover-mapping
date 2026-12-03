@@ -12,7 +12,7 @@ library(data.table)
 #For landsat
 #Use fread() from the data.table package instead of read.csv from base R because
 #the former is more memory-efficient
-landsat_meta <- fread("meta/index.csv")
+landsat_meta <- fread("meta_landsat/index.csv")
 head(landsat_meta)
 
 summary(landsat_meta$DATE_ACQUIRED)
