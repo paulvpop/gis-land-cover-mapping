@@ -220,7 +220,3 @@ plot(network_clean2,
 
 dev.off()
 
-# Note: Every time, you re-run the plotting step, it produces a variant of the plot with the
-# same sizes of bubbles/nodes and overlaps but with different orientations of the networks.
-If you want a consistently reproducible plot, set a seed during the step.**
-
