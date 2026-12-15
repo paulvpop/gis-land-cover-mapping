@@ -200,7 +200,7 @@ network_clean2 <- delete.vertices(network_clean2, degree(network_clean2) == 0)
 
 # Now plot the clean network
 
-set.seed(4) # Set and run with the same random seed number to generate the 
+set.seed(42) # Set and run with the same random seed number to generate the 
 # exact same plot again next time
 
 png("sent_network_fr_layout.png", width = 1400, height = 1400, res = 300)
