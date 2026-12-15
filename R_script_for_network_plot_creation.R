@@ -101,6 +101,10 @@ network_clean <- graph_from_adjacency_matrix(mat_lnd,
 network_clean <- delete_vertices(network_clean, degree(network_clean) == 0)
 
 # Now plot the clean network
+
+set.seed(7) # Set and run with the same random seed number to generate the 
+# exact same plot again next time
+
 png("landsat_network_fr_layout.png", width = 1400, height = 1400, res = 300)
 
 par(mar = c(0, 0, 2, 0), cex.main = 0.8)
@@ -195,6 +199,10 @@ network_clean2 <- graph_from_adjacency_matrix(mat_sent,
 network_clean2 <- delete.vertices(network_clean2, degree(network_clean2) == 0)
 
 # Now plot the clean network
+
+set.seed(4) # Set and run with the same random seed number to generate the 
+# exact same plot again next time
+
 png("sent_network_fr_layout.png", width = 1400, height = 1400, res = 300)
 
 par(mar = c(0, 0, 2, 0), cex.main = 0.8)
