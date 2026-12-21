@@ -44,4 +44,4 @@ Acknowledgements: Reva Thekkoot (Affiliation at the time of publication: intern,
 
 *Version 1.0 - last updated 2026-12-21 Last update - added section names*
 
-
+The PDF for the entire workflow can be found [here](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/Free_and_open_source_end_to_end_land_cover_mapping_manual_PopP.pdf).
