@@ -24,21 +24,21 @@ Acknowledgements: Reva Thekkoot (Affiliation at the time of publication: intern,
 
 ## Sections
 
-[01. Software installation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/01.%20Software%20installation.md)
-[02. Training data collection](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/02.%20Training%20data%20collection.md)
-[03. Data querying and download](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/03.%20Data%20querying%20and%20download.md)
-[04. Radiometric corrections - theory](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/04.%20Radiometric%20corrections%20-%20theory.md)
-[05. Level 2 processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/05.%20Level%202%20processing.md)
-[06. Level 3 processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/06.%20Level%203%20processing.md)
-[07. Sampling](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/07.%20Sampling.md)
-[08. Model training](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/08.%20Model%20training.md)
-[09. Model prediction](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/09.%20Model%20prediction.md)
-[10. Classified map visualisation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/10.%20Classified%20map%20visualisation.md)
-[11. Post processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/11.%20Post%20processing.md)
-[12. Accuracy assessment](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/12.%20Accuracy%20assessment.md)
-[13. Integration](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/13.%20Integration.md)
-[14. Area estimation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/14.%20Area%20estimation.md)
-[15. Network plot creation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/15.%20Network%20plot%20creation.md)
+[01. Software installation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/01.%20Software%20installation.md) <br>
+[02. Training data collection](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/02.%20Training%20data%20collection.md) <br>
+[03. Data querying and download](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/03.%20Data%20querying%20and%20download.md) <br>
+[04. Radiometric corrections - theory](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/04.%20Radiometric%20corrections%20-%20theory.md) <br>
+[05. Level 2 processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/05.%20Level%202%20processing.md) <br>
+[06. Level 3 processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/06.%20Level%203%20processing.md) <br>
+[07. Sampling](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/07.%20Sampling.md) <br>
+[08. Model training](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/08.%20Model%20training.md) <br>
+[09. Model prediction](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/09.%20Model%20prediction.md) <br>
+[10. Classified map visualisation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/10.%20Classified%20map%20visualisation.md) <br>
+[11. Post processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/11.%20Post%20processing.md) <br>
+[12. Accuracy assessment](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/12.%20Accuracy%20assessment.md) <br>
+[13. Integration](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/13.%20Integration.md) <br>
+[14. Area estimation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/14.%20Area%20estimation.md) <br>
+[15. Network plot creation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/15.%20Network%20plot%20creation.md) <br>
 
 *Version 1.0 - last updated 2026-12-21 Last update - added section names*
 
