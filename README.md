@@ -1,3 +1,5 @@
+# 00. Introduction
+
 Freely available moderate-resolution data from Landsat (at ~30 m resolution) and Sentinel (at ~10 m resolution) allows for large and small scale environmental mapping of land cover classes, which allows for understanding how a natural landscape has changed, and how their change affects wildlife populations. This protocol is designed to provide a complete workflow using existing free and open source tools for land cover mapping using free moderate-resolution data from the initial stage of software installation (and troubleshooting), data querying and data download to creating an accurate land-cover map for a location and its visualisation for publication. This workflow will largely use a little-known optimised command-line program called FORCE (Framework for Operational Radiometric Correction for Environmental monitoring) that has many useful modules for a variety of purposes. The modules radiometric corrections, spectral-temporal metrics for better training data, and machine learning models for classification. This workflow will also incorporate several custom-written R scripts and QGIS in the workflow involving FORCE to create a modelling framework that is solely dependent on free and open access software, thereby making it reproducible. While reproducibility is a requirement for the scientific method, most studies in the field of ecological geospatial analysis are unfortunately un-replicable as they are 1) dependent on memory-hogging GUI-based paid software 2) without any replicable code or proper documentation for methodology. Through this workflow, I aim to change this practice, and help liberate spatial science, a necessity for developing countries like India who simultaneously lack key resources and also face rapid massive environmental damage.
 
 This study was carried out under the BIRD lab, ATREE, Bengaluru (PI: Rajkamal Goswami).
@@ -19,3 +21,25 @@ Laptop running GNU/Linux 6.8.0-62-generic OS (Ubuntu 24.04.2 LTS); Lenovo IdeaPa
 To post about any issues or changes you would like, post it here: https://github.com/paulvpop/gis-land-cover-mapping/issues
 
 Acknowledgements: Reva Thekkoot (Affiliation at the time of publication: intern, BIRD Lab, ATREE Bengaluru) and Pujan Mehta (Affiliation at the time of publication: Research Associate, Foundation for Ecological Security) provided their help in testing part of this workflow in their systems, and also assisted me during the workshop to teach this workflow that I had conducted on the second day of Student Conference on Conservation Science - Bengaluru 2025 (SCCS-2025; on 23rd September 2025): https://www.sccs-bng.org/workshop-2.html#btnDay1Workshop10 (link no longer functional).
+
+## Sections
+
+[01. Software installation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/01.%20Software%20installation.md)
+[02. Training data collection](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/02.%20Training%20data%20collection.md)
+[03. Data querying and download](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/03.%20Data%20querying%20and%20download.md)
+[04. Radiometric corrections - theory](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/04.%20Radiometric%20corrections%20-%20theory.md)
+[05. Level 2 processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/05.%20Level%202%20processing.md)
+[06. Level 3 processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/06.%20Level%203%20processing.md)
+[07. Sampling](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/07.%20Sampling.md)
+[08. Model training](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/08.%20Model%20training.md)
+[09. Model prediction](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/09.%20Model%20prediction.md)
+[10. Classified map visualisation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/10.%20Classified%20map%20visualisation.md)
+[11. Post processing](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/11.%20Post%20processing.md)
+[12. Accuracy assessment](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/12.%20Accuracy%20assessment.md)
+[13. Integration](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/13.%20Integration.md)
+[14. Area estimation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/14.%20Area%20estimation.md)
+[15. Network plot creation](https://github.com/paulvpop/gis-land-cover-mapping/blob/main/15.%20Network%20plot%20creation.md)
+
+*Version 1.0 - last updated 2026-12-21 Last update - added section names*
+
+
